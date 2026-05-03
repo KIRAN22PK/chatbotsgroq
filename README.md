@@ -37,7 +37,6 @@ ai-projects/
 │── code-explainer/
 ▶️ How to Run Any Project
 Clone the repository:
-git clone https://github.com/your-username/ai-projects.git
 Navigate to any project:
 cd chatbot
 Install dependencies:
